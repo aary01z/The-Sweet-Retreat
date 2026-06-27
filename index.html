@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Sweet Retreat | Artisan Cakes — Mumbai & Pune</title>
+  <meta name="description" content="Order premium handcrafted cakes with same-day delivery in Mumbai and Pune. Birthday, anniversary, designer, theme and custom cakes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       ANNOUNCEMENT BAR
+  ══════════════════════════════════════════ -->
+  <div class="announcement-bar" id="announcementBar">
+    <div class="ann-marquee">
+      <span>🎂 Free delivery on orders above ₹599 &nbsp;|&nbsp; 🚀 Same Day Delivery in Mumbai &amp; Pune &nbsp;|&nbsp; 💬 WhatsApp us: +91 72083 54808 &nbsp;|&nbsp; ✨ 100% Fresh · Baked Daily &nbsp;|&nbsp;</span>
+      <span aria-hidden="true">🎂 Free delivery on orders above ₹599 &nbsp;|&nbsp; 🚀 Same Day Delivery in Mumbai &amp; Pune &nbsp;|&nbsp; 💬 WhatsApp us: +91 72083 54808 &nbsp;|&nbsp; ✨ 100% Fresh · Baked Daily &nbsp;|&nbsp;</span>
+    </div>
+    <button class="ann-close" id="closeAnn" aria-label="Close announcement">✕</button>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="The Sweet Retreat – Home">
+        <svg class="logo-svg" width="38" height="38" viewBox="0 0 38 38" fill="none" aria-hidden="true">
+          <rect x="5" y="21" width="28" height="12" rx="3.5" fill="#A32052"/>
+          <path d="M5 21 Q8.5 17 12 21 Q15.5 17 19 21 Q22.5 17 26 21 Q29.5 17 33 21" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+          <rect x="9" y="13" width="20" height="10" rx="2.5" fill="#D45C82"/>
+          <path d="M9 13 Q12 10 15 13 Q18 10 21 13 Q24 10 27 13 Q30 10 33 13" stroke="white" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+          <rect x="14" y="7" width="10" height="8" rx="2" fill="#C9883A"/>
+          <line x1="19" y1="5.5" x2="19" y2="3" stroke="#A32052" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="19" cy="2" r="2" fill="#C9883A"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-name">The Sweet Retreat</span>
+          <span class="logo-sub">Artisan Cakes · Mumbai &amp; Pune</span>
+        </div>
+      </a>
+
+      <!-- Location Picker -->
+      <div class="location-picker" id="locationPicker">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div class="loc-text">
+          <span class="loc-label">Delivering to</span>
+          <span class="loc-city" id="cityDisplay">Mumbai</span>
+        </div>
+        <svg class="chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        <div class="city-dropdown" id="cityDropdown" role="menu">
+          <p class="city-dd-title">Select City</p>
+          <button class="city-opt active" data-city="Mumbai" role="menuitem">📍 Mumbai</button>
+          <button class="city-opt" data-city="Pune" role="menuitem">📍 Pune</button>
+        </div>
+      </div>
+
+      <!-- Main Nav -->
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+
+        <!-- Cakes Mega -->
+        <div class="nav-item has-mega">
+          <button class="nav-btn" aria-haspopup="true" aria-expanded="false">
+            Cakes <svg class="chev-sm" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="mega-panel" role="menu" aria-label="Cakes menu">
+            <div class="mega-grid">
+              <div class="mega-col">
+                <span class="mega-col-title">🎉 By Occasion</span>
+                <a href="#" role="menuitem">Birthday Cakes</a>
+                <a href="#" role="menuitem">Anniversary Cakes</a>
+                <a href="#" role="menuitem">Wedding Cakes</a>
+                <a href="#" role="menuitem">Baby Shower</a>
+                <a href="#" role="menuitem">Valentine's Day</a>
+                <a href="#" role="menuitem">Farewell Cakes</a>
+                <a href="#" role="menuitem">Congratulations</a>
+              </div>
+              <div class="mega-col">
+                <span class="mega-col-title">🎨 By Style</span>
+                <a href="#" role="menuitem">Designer Cakes</a>
+                <a href="#" role="menuitem">Photo Cakes</a>
+                <a href="#" role="menuitem">Eggless Cakes</a>
+                <a href="#" role="menuitem">Bento Cakes</a>
+                <a href="#" role="menuitem">Drip Cakes</a>
+                <a href="#" role="menuitem">Multi-Tier Cakes</a>
+                <a href="#" role="menuitem">Custom Cakes</a>
+              </div>
+              <div class="mega-col">
+                <span class="mega-col-title">👤 For Someone</span>
+                <a href="#" role="menuitem">For Kids</a>
+                <a href="#" role="menuitem">For Him</a>
+                <a href="#" role="menuitem">For Her</a>
+                <a href="#" role="menuitem">For Mom</a>
+                <a href="#" role="menuitem">For Dad</a>
+                <a href="#" role="menuitem">For Boss</a>
+                <a href="#" role="menuitem">For Best Friend</a>
+              </div>
+              <div class="mega-col mega-gold-col">
+                <span class="mega-col-title">⭐ Top Picks</span>
+                <a href="#" role="menuitem">🔥 Bestsellers</a>
+                <a href="#" role="menuitem">✨ New Arrivals</a>
+                <a href="#" role="menuitem">⚡ Express Delivery</a>
+                <a href="#" role="menuitem">💰 Under ₹999</a>
+                <a href="#" role="menuitem">🎁 Gift Sets</a>
+                <a href="#" role="menuitem">🥚 Eggless Special</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Theme Cakes Mega -->
+        <div class="nav-item has-mega">
+          <button class="nav-btn" aria-haspopup="true" aria-expanded="false">
+            Theme Cakes <svg class="chev-sm" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="mega-panel" role="menu" aria-label="Theme cakes menu">
+            <div class="mega-grid">
+              <div class="mega-col">
+                <span class="mega-col-title">🧒 For Kids</span>
+                <a href="#" role="menuitem">Spiderman Cakes</a>
+                <a href="#" role="menuitem">Unicorn Cakes</a>
+                <a href="#" role="menuitem">Princess Cakes</a>
+                <a href="#" role="menuitem">Dinosaur Cakes</a>
+                <a href="#" role="menuitem">Doraemon Cakes</a>
+                <a href="#" role="menuitem">Baby Shark Cakes</a>
+                <a href="#" role="menuitem">All Kids Cakes →</a>
+              </div>
+              <div class="mega-col">
+                <span class="mega-col-title">🦸 Characters</span>
+                <a href="#" role="menuitem">Barbie Cakes</a>
+                <a href="#" role="menuitem">Avengers Cakes</a>
+                <a href="#" role="menuitem">Peppa Pig Cakes</a>
+                <a href="#" role="menuitem">Iron Man Cakes</a>
+                <a href="#" role="menuitem">Bluey Cakes</a>
+                <a href="#" role="menuitem">Naruto Cakes</a>
+                <a href="#" role="menuitem">All Characters →</a>
+              </div>
+              <div class="mega-col">
+                <span class="mega-col-title">👩 Grown-Up Themes</span>
+                <a href="#" role="menuitem">Makeup Cakes</a>
+                <a href="#" role="menuitem">Bride To Be</a>
+                <a href="#" role="menuitem">Gym &amp; Fitness</a>
+                <a href="#" role="menuitem">Beer Cakes</a>
+                <a href="#" role="menuitem">Travel Cakes</a>
+                <a href="#" role="menuitem">Music Cakes</a>
+                <a href="#" role="menuitem">All Themes →</a>
+              </div>
+              <div class="mega-col">
+                <span class="mega-col-title">🏆 Sports</span>
+                <a href="#" role="menuitem">Cricket Cakes</a>
+                <a href="#" role="menuitem">Football Cakes</a>
+                <a href="#" role="menuitem">Basketball Cakes</a>
+                <a href="#" role="menuitem">Racing Cakes</a>
+                <a href="#" role="menuitem" class="mega-view-all">All Sports →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flavours Mega -->
+        <div class="nav-item has-mega">
+          <button class="nav-btn" aria-haspopup="true" aria-expanded="false">
+            Flavours <svg class="chev-sm" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="mega-panel flavour-mega" role="menu">
+            <div class="flavour-chip-grid">
+              <a href="#" class="flav-chip" role="menuitem"><span>🍫</span>Chocolate</a>
+              <a href="#" class="flav-chip" role="menuitem"><span>🍦</span>Vanilla</a>
+              <a href="#" class="flav-chip" role="menuitem"><span>❤️</span>Red Velvet</a>
+              <a href="#" class="flav-chip" role="menuitem"><span>🍓</span>Strawberry</a>
+              <a href="#" class="flav-chip" role="menuitem"><span>🥭</span>Mango</a>
+              <a href="#" class="flav-chip" role="menuitem"><span>🫐</span>Blueberry</a>
+              <a href="#" class="flav-chip" role="menuitem"><span>🌰</span>Butterscotch</a>
+              <a href="#" class="flav-chip" role="menuitem"><span>🖤</span>Black Forest</a>
+              <a href="#" class="flav-chip" role="menuitem"><span>🍍</span>Pineapple</a>
+              <a href="#" class="flav-chip" role="menuitem"><span>🍋</span>Lemon</a>
+              <a href="#" class="flav-chip" role="menuitem"><span>⬛</span>Oreo</a>
+              <a href="#" class="flav-chip" role="menuitem"><span>🍮</span>Caramel</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Custom Order -->
+        <div class="nav-item">
+          <a href="#" class="nav-btn custom-nav-btn">✏️ Custom Order</a>
+        </div>
+
+      </nav>
+
+      <!-- Nav Right Actions -->
+      <div class="nav-actions">
+        <button class="nav-icon-btn" aria-label="Search">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="nav-icon-btn track-btn" aria-label="Track Order" title="Track Order">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="1.5"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          <span class="btn-lbl">Track</span>
+        </button>
+        <button class="nav-icon-btn cart-icon-btn" aria-label="Cart" title="Cart">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="nav-icon-btn" aria-label="My Profile" title="Profile">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════
+       HERO CAROUSEL
+  ══════════════════════════════════════════ -->
+  <section class="hero-section" id="heroSection" aria-label="Featured Promotions">
+    <div class="hero-track" id="heroTrack">
+
+      <!-- SLIDE 1 · BIRTHDAY -->
+      <article class="hero-slide slide-birthday" aria-label="Birthday Cakes">
+        <div class="slide-content">
+          <span class="slide-eyebrow">🎂 Birthday Specials</span>
+          <h1 class="slide-title">Make Every Birthday<br><em>Truly Unforgettable</em></h1>
+          <p class="slide-desc">Handcrafted with love. Delivered fresh. Made just for you.</p>
+          <div class="slide-cta-row">
+            <a href="#" class="slide-cta-primary">Order Birthday Cake</a>
+            <a href="#" class="slide-cta-ghost">Explore All →</a>
+          </div>
+          <div class="slide-badges">
+            <span>✓ Same Day Delivery</span>
+            <span>✓ 100% Fresh</span>
+            <span>✓ Custom Message</span>
+          </div>
+        </div>
+        <div class="slide-img-area">
+          <!--
+            ★ CLIENT IMAGE — BIRTHDAY CAKE ★
+            ─────────────────────────────────
+            Download the photo from:
+            https://www.instagram.com/p/DZ5Nn0ognAl/
+
+            Save as: assets/img/hero-birthday.jpg
+            Then replace this <div> with:
+            <img src="assets/img/hero-birthday.jpg" alt="Happy Birthday Cake by The Sweet Retreat" class="hero-cake-img" />
+          -->
+          <div class="hero-blob birthday-blob">
+            <div class="blob-deco d1"></div>
+            <div class="blob-deco d2"></div>
+            <div class="blob-deco d3"></div>
+            <span class="blob-emoji">🎂</span>
+            <p class="blob-label">Client Photo Here</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SLIDE 2 · THEME CAKES -->
+      <article class="hero-slide slide-theme" aria-label="Theme Cakes">
+        <div class="slide-content">
+          <span class="slide-eyebrow">🦸 Theme Cakes</span>
+          <h1 class="slide-title">Characters Come Alive<br><em>On Your Cake</em></h1>
+          <p class="slide-desc">From superheroes to princesses — we bring every dream to life in fondant and frosting.</p>
+          <div class="slide-cta-row">
+            <a href="#" class="slide-cta-primary">Shop Theme Cakes</a>
+            <a href="#" class="slide-cta-ghost">View Gallery →</a>
+          </div>
+          <div class="slide-badges">
+            <span>✓ Spiderman</span>
+            <span>✓ Unicorn</span>
+            <span>✓ 50+ Themes</span>
+          </div>
+        </div>
+        <div class="slide-img-area">
+          <!--
+            ★ CLIENT IMAGE — SPIDERMAN CAKE ★
+            ──────────────────────────────────
+            Download from: https://www.instagram.com/p/DZ4B2HIgjJ5/
+            Save as: assets/img/hero-spiderman.jpg
+            Replace this <div> with:
+            <img src="assets/img/hero-spiderman.jpg" alt="Spiderman Theme Cake" class="hero-cake-img" />
+          -->
+          <div class="hero-blob theme-blob">
+            <div class="blob-deco d1"></div>
+            <div class="blob-deco d2"></div>
+            <span class="blob-emoji">🕷️</span>
+            <p class="blob-label">Client Photo Here</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- SLIDE 3 · ANNIVERSARY -->
+      <article class="hero-slide slide-anniversary" aria-label="Anniversary Cakes">
+        <div class="slide-content">
+          <span class="slide-eyebrow">💑 Anniversary Special</span>
+          <h1 class="slide-title">Celebrate Your Love<br><em>With Sweet Elegance</em></h1>
+          <p class="slide-desc">Luxurious anniversary cakes crafted to honour every milestone and every shared memory.</p>
+          <div class="slide-cta-row">
+            <a href="#" class="slide-cta-primary">Order Anniversary Cake</a>
+            <a href="#" class="slide-cta-ghost">Customise Yours →</a>
+          </div>
+          <div class="slide-badges">
+            <span>✓ Personalised</span>
+            <span>✓ Fresh Roses</span>
+            <span>✓ Gift Wrapping</span>
+          </div>
+        </div>
+        <div class="slide-img-area">
+          <!--
+            ★ CLIENT IMAGE — ANNIVERSARY CAKE ★
+            ─────────────────────────────────────
+            Download from: https://www.instagram.com/p/DXo5HobkUri/
+            Save as: assets/img/hero-anniversary.jpg
+            Replace this <div> with:
+            <img src="assets/img/hero-anniversary.jpg" alt="Anniversary Cake" class="hero-cake-img" />
+          -->
+          <div class="hero-blob anniversary-blob">
+            <div class="blob-deco d1"></div>
+            <div class="blob-deco d2"></div>
+            <span class="blob-emoji">💑</span>
+            <p class="blob-label">Client Photo Here</p>
+          </div>
+        </div>
+      </article>
+
+    </div><!-- /hero-track -->
+
+    <button class="hero-arrow h-prev" id="heroPrev" aria-label="Previous slide">&#8249;</button>
+    <button class="hero-arrow h-next" id="heroNext" aria-label="Next slide">&#8250;</button>
+    <div class="hero-dots" id="heroDots" role="tablist" aria-label="Slide navigation">
+      <button class="h-dot active" data-slide="0" role="tab" aria-selected="true" aria-label="Slide 1: Birthday"></button>
+      <button class="h-dot" data-slide="1" role="tab" aria-selected="false" aria-label="Slide 2: Theme Cakes"></button>
+      <button class="h-dot" data-slide="2" role="tab" aria-selected="false" aria-label="Slide 3: Anniversary"></button>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       CATEGORY STRIP
+  ══════════════════════════════════════════ -->
+  <section class="cat-strip" aria-label="Browse by category">
+    <div class="strip-wrap">
+      <button class="strip-arrow s-left" id="stripLeft" aria-label="Scroll left">&#8249;</button>
+      <div class="strip-scroll" id="catStrip" role="list">
+        <a href="#" class="cat-pill active" role="listitem">🎂 Birthday</a>
+        <a href="#" class="cat-pill" role="listitem">💑 Anniversary</a>
+        <a href="#" class="cat-pill" role="listitem">👰 Wedding</a>
+        <a href="#" class="cat-pill" role="listitem">🦸 Theme Cakes</a>
+        <a href="#" class="cat-pill" role="listitem">👶 Baby Shower</a>
+        <a href="#" class="cat-pill" role="listitem">🍫 Chocolate</a>
+        <a href="#" class="cat-pill" role="listitem">🌹 Valentine's</a>
+        <a href="#" class="cat-pill" role="listitem">🎨 Designer</a>
+        <a href="#" class="cat-pill" role="listitem">📷 Photo Cakes</a>
+        <a href="#" class="cat-pill" role="listitem">🥚 Eggless</a>
+        <a href="#" class="cat-pill" role="listitem">✏️ Custom</a>
+        <a href="#" class="cat-pill" role="listitem">🎁 Gift Sets</a>
+        <a href="#" class="cat-pill" role="listitem">🏆 Bestsellers</a>
+      </div>
+      <button class="strip-arrow s-right" id="stripRight" aria-label="Scroll right">&#8250;</button>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SHOP BY OCCASION
+  ══════════════════════════════════════════ -->
+  <section class="page-section" aria-labelledby="occasionsHeading">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="sec-script">Every Moment Matters</p>
+        <h2 class="sec-title" id="occasionsHeading">Shop by Occasion</h2>
+        <p class="sec-sub">The perfect cake for every celebration in your life</p>
+      </div>
+      <div class="occasions-grid">
+        <a href="#" class="occ-card reveal" style="--delay:0s"><div class="occ-img" style="background:linear-gradient(145deg,#fce4ec,#f48fb1)"><span>🎂</span></div><p>Birthday</p></a>
+        <a href="#" class="occ-card reveal" style="--delay:.06s"><div class="occ-img" style="background:linear-gradient(145deg,#fff3e0,#ffcc80)"><span>💑</span></div><p>Anniversary</p></a>
+        <a href="#" class="occ-card reveal" style="--delay:.12s"><div class="occ-img" style="background:linear-gradient(145deg,#f3e5f5,#ce93d8)"><span>👰</span></div><p>Wedding</p></a>
+        <a href="#" class="occ-card reveal" style="--delay:.18s"><div class="occ-img" style="background:linear-gradient(145deg,#e3f2fd,#90caf9)"><span>👶</span></div><p>Baby Shower</p></a>
+        <a href="#" class="occ-card reveal" style="--delay:.24s"><div class="occ-img" style="background:linear-gradient(145deg,#fce4ec,#ef9a9a)"><span>🌹</span></div><p>Valentine's</p></a>
+        <a href="#" class="occ-card reveal" style="--delay:.30s"><div class="occ-img" style="background:linear-gradient(145deg,#e8f5e9,#a5d6a7)"><span>🎓</span></div><p>Graduation</p></a>
+        <a href="#" class="occ-card reveal" style="--delay:.36s"><div class="occ-img" style="background:linear-gradient(145deg,#e0f2f1,#80cbc4)"><span>🏆</span></div><p>Congratulations</p></a>
+        <a href="#" class="occ-card reveal" style="--delay:.42s"><div class="occ-img" style="background:linear-gradient(145deg,#fff8e1,#ffe082)"><span>✏️</span></div><p>Custom Order</p></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave Divider -->
+  <div class="wave-div" aria-hidden="true">
+    <svg viewBox="0 0 1440 52" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 26C240 52 480 0 720 26C960 52 1200 0 1440 26V52H0V26Z" fill="#FEF0F5"/></svg>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       TRENDING CAKES
+  ══════════════════════════════════════════ -->
+  <section class="page-section blush-bg" aria-labelledby="trendingHeading">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="sec-script">Loved by Everyone</p>
+        <h2 class="sec-title" id="trendingHeading">Trending Right Now</h2>
+        <p class="sec-sub">Our most-ordered cakes this week</p>
+      </div>
+      <div class="products-wrap">
+        <button class="prod-arrow p-left" id="trendLeft" aria-label="Scroll left">&#8249;</button>
+        <div class="products-scroll" id="trendScroll">
+
+          <div class="prod-card reveal">
+            <div class="prod-badge">🔥 Bestseller</div>
+            <div class="prod-img" style="background:linear-gradient(135deg,#2c1500,#6d3a1f,#8b4513)"><span class="prod-emoji">🍫</span></div>
+            <div class="prod-body">
+              <h3>Dark Chocolate Truffle</h3>
+              <p class="prod-meta">Chocolate · Eggless Available</p>
+              <div class="prod-stars">★★★★★ <span>(128)</span></div>
+              <div class="prod-foot">
+                <span class="prod-price">₹799</span>
+                <button class="add-btn">+ Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prod-card reveal">
+            <div class="prod-badge new-bdg">✨ New</div>
+            <div class="prod-img" style="background:linear-gradient(135deg,#7b1fa2,#c62828)"><span class="prod-emoji">❤️</span></div>
+            <div class="prod-body">
+              <h3>Classic Red Velvet</h3>
+              <p class="prod-meta">Red Velvet · Cream Cheese</p>
+              <div class="prod-stars">★★★★★ <span>(94)</span></div>
+              <div class="prod-foot">
+                <span class="prod-price">₹899</span>
+                <button class="add-btn">+ Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prod-card reveal">
+            <div class="prod-badge">🎂 Popular</div>
+            <div class="prod-img" style="background:linear-gradient(135deg,#f8bbd0,#e91e63)"><span class="prod-emoji">🎂</span></div>
+            <div class="prod-body">
+              <h3>Birthday Dream Cake</h3>
+              <p class="prod-meta">Vanilla Funfetti · Buttercream</p>
+              <div class="prod-stars">★★★★★ <span>(212)</span></div>
+              <div class="prod-foot">
+                <span class="prod-price">₹999</span>
+                <button class="add-btn">+ Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prod-card reveal">
+            <div class="prod-img" style="background:linear-gradient(135deg,#0d1b4b,#1565c0,#e53935)"><span class="prod-emoji">🕷️</span></div>
+            <div class="prod-body">
+              <h3>Spiderman Theme Cake</h3>
+              <p class="prod-meta">Chocolate · Fondant Design</p>
+              <div class="prod-stars">★★★★★ <span>(57)</span></div>
+              <div class="prod-foot">
+                <span class="prod-price">₹1,499</span>
+                <button class="add-btn">+ Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prod-card reveal">
+            <div class="prod-badge">💑 Special</div>
+            <div class="prod-img" style="background:linear-gradient(135deg,#fff3e0,#c9883a)"><span class="prod-emoji">🌹</span></div>
+            <div class="prod-body">
+              <h3>Anniversary Rose Cake</h3>
+              <p class="prod-meta">Butterscotch · Fresh Cream Roses</p>
+              <div class="prod-stars">★★★★★ <span>(83)</span></div>
+              <div class="prod-foot">
+                <span class="prod-price">₹1,199</span>
+                <button class="add-btn">+ Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prod-card reveal">
+            <div class="prod-img" style="background:linear-gradient(135deg,#e8f5e9,#2e7d32)"><span class="prod-emoji">🫐</span></div>
+            <div class="prod-body">
+              <h3>Blueberry Cheesecake</h3>
+              <p class="prod-meta">Blueberry · Biscuit Base</p>
+              <div class="prod-stars">★★★★½ <span>(44)</span></div>
+              <div class="prod-foot">
+                <span class="prod-price">₹1,099</span>
+                <button class="add-btn">+ Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prod-card reveal">
+            <div class="prod-badge">🦄 Trending</div>
+            <div class="prod-img" style="background:linear-gradient(135deg,#e1bee7,#9c27b0)"><span class="prod-emoji">🦄</span></div>
+            <div class="prod-body">
+              <h3>Unicorn Dream Cake</h3>
+              <p class="prod-meta">Vanilla · Rainbow Sponge</p>
+              <div class="prod-stars">★★★★★ <span>(176)</span></div>
+              <div class="prod-foot">
+                <span class="prod-price">₹1,349</span>
+                <button class="add-btn">+ Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prod-card reveal">
+            <div class="prod-img" style="background:linear-gradient(135deg,#fffde7,#f57f17)"><span class="prod-emoji">🥭</span></div>
+            <div class="prod-body">
+              <h3>Mango Delight Cake</h3>
+              <p class="prod-meta">Fresh Mango · Mousse Layers</p>
+              <div class="prod-stars">★★★★★ <span>(61)</span></div>
+              <div class="prod-foot">
+                <span class="prod-price">₹949</span>
+                <button class="add-btn">+ Add</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <button class="prod-arrow p-right" id="trendRight" aria-label="Scroll right">&#8250;</button>
+      </div>
+      <div class="view-all-wrap">
+        <a href="#" class="view-all-btn">View All Cakes →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave Divider (flipped) -->
+  <div class="wave-div wave-flip" aria-hidden="true">
+    <svg viewBox="0 0 1440 52" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 26C240 52 480 0 720 26C960 52 1200 0 1440 26V52H0V26Z" fill="#FEF0F5"/></svg>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       SHOP BY FLAVOUR
+  ══════════════════════════════════════════ -->
+  <section class="page-section" aria-labelledby="flavoursHeading">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="sec-script">Something for Every Palate</p>
+        <h2 class="sec-title" id="flavoursHeading">Shop by Flavour</h2>
+        <p class="sec-sub">Choose your favourite or let us suggest the perfect one</p>
+      </div>
+      <div class="flavours-grid">
+        <a href="#" class="flav-card reveal"><div class="flav-circle" style="background:linear-gradient(145deg,#3e1a00,#7b3a1a)"><span>🍫</span></div><p>Chocolate</p></a>
+        <a href="#" class="flav-card reveal"><div class="flav-circle" style="background:linear-gradient(145deg,#fff9e6,#d4a017)"><span>🍦</span></div><p>Vanilla</p></a>
+        <a href="#" class="flav-card reveal"><div class="flav-circle" style="background:linear-gradient(145deg,#6a0a2c,#c62828)"><span>❤️</span></div><p>Red Velvet</p></a>
+        <a href="#" class="flav-card reveal"><div class="flav-circle" style="background:linear-gradient(145deg,#ff8a80,#c62828)"><span>🍓</span></div><p>Strawberry</p></a>
+        <a href="#" class="flav-card reveal"><div class="flav-circle" style="background:linear-gradient(145deg,#ffe082,#e65100)"><span>🥭</span></div><p>Mango</p></a>
+        <a href="#" class="flav-card reveal"><div class="flav-circle" style="background:linear-gradient(145deg,#9fa8da,#1a237e)"><span>🫐</span></div><p>Blueberry</p></a>
+        <a href="#" class="flav-card reveal"><div class="flav-circle" style="background:linear-gradient(145deg,#ffe0b2,#bf360c)"><span>🌰</span></div><p>Butterscotch</p></a>
+        <a href="#" class="flav-card reveal"><div class="flav-circle" style="background:linear-gradient(145deg,#263238,#455a64)"><span>🖤</span></div><p>Black Forest</p></a>
+        <a href="#" class="flav-card reveal"><div class="flav-circle" style="background:linear-gradient(145deg,#fffde7,#f9a825)"><span>🍍</span></div><p>Pineapple</p></a>
+        <a href="#" class="flav-card reveal"><div class="flav-circle" style="background:linear-gradient(145deg,#f1f8e9,#558b2f)"><span>🍋</span></div><p>Lemon</p></a>
+        <a href="#" class="flav-card reveal"><div class="flav-circle" style="background:linear-gradient(145deg,#424242,#757575)"><span>⬛</span></div><p>Oreo</p></a>
+        <a href="#" class="flav-card reveal"><div class="flav-circle" style="background:linear-gradient(145deg,#fff8e1,#c9883a)"><span>🍮</span></div><p>Caramel</p></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       WHY CHOOSE US
+  ══════════════════════════════════════════ -->
+  <section class="page-section blush-bg" aria-labelledby="whyHeading">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="sec-script">Our Promise to You</p>
+        <h2 class="sec-title" id="whyHeading">Why The Sweet Retreat?</h2>
+        <p class="sec-sub">We put our heart into every cake we make</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal" style="--delay:0s">
+          <div class="why-icon">🚀</div>
+          <h3>Express Delivery</h3>
+          <p>Same-day and next-day delivery across Mumbai and Pune. Your cake arrives fresh, always on time.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:.1s">
+          <div class="why-icon">👩‍🍳</div>
+          <h3>Expert Bakers</h3>
+          <p>Handcrafted by trained pastry chefs using only the finest ingredients — no shortcuts, ever.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:.2s">
+          <div class="why-icon">🎨</div>
+          <h3>Custom Designs</h3>
+          <p>We bring your vision to life — from intricate character themes to personalised photos and messages.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:.3s">
+          <div class="why-icon">💯</div>
+          <h3>100% Fresh</h3>
+          <p>Baked fresh the day of delivery. Zero preservatives. Pure ingredients. Unforgettable taste.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       HOW TO ORDER
+  ══════════════════════════════════════════ -->
+  <section class="page-section" aria-labelledby="howHeading">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="sec-script">Simple &amp; Sweet</p>
+        <h2 class="sec-title" id="howHeading">Order in 3 Easy Steps</h2>
+        <p class="sec-sub">Getting your dream cake is easier than you think</p>
+      </div>
+      <div class="steps-row">
+        <div class="step reveal" style="--delay:0s">
+          <div class="step-num">01</div>
+          <div class="step-icon">🎂</div>
+          <h3>Choose Your Cake</h3>
+          <p>Browse our collection or describe your perfect custom cake to us.</p>
+        </div>
+        <div class="step-connector" aria-hidden="true">→</div>
+        <div class="step reveal" style="--delay:.12s">
+          <div class="step-num">02</div>
+          <div class="step-icon">📅</div>
+          <h3>Pick Date &amp; Address</h3>
+          <p>Select your delivery date and confirm your address in Mumbai or Pune.</p>
+        </div>
+        <div class="step-connector" aria-hidden="true">→</div>
+        <div class="step reveal" style="--delay:.24s">
+          <div class="step-num">03</div>
+          <div class="step-icon">🎉</div>
+          <h3>Celebrate!</h3>
+          <p>Receive your fresh, gorgeous cake and make memories that last forever.</p>
+        </div>
+      </div>
+      <div class="how-cta-row">
+        <a href="https://wa.me/917208354808" class="cta-wa" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Order on WhatsApp
+        </a>
+        <a href="tel:+917208354808" class="cta-call">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.09 9.81a19.78 19.78 0 01-3.07-8.67A2 2 0 013 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          Call Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       TESTIMONIALS
+  ══════════════════════════════════════════ -->
+  <section class="page-section blush-bg" aria-labelledby="testHeading">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="sec-script">Happy Customers</p>
+        <h2 class="sec-title" id="testHeading">What Our Sweet Family Says</h2>
+      </div>
+      <div class="test-wrapper">
+        <button class="test-arrow t-left" id="testLeft" aria-label="Previous review">&#8249;</button>
+        <div class="test-track" id="testTrack">
+          <div class="test-card active">
+            <div class="test-stars" aria-label="5 stars">★★★★★</div>
+            <p class="test-quote">"The birthday cake was absolutely gorgeous! The detail on the design was incredible and it tasted even better than it looked. My daughter was overjoyed. Definitely ordering again!"</p>
+            <div class="test-author"><div class="test-avatar">P</div><div><strong>Priya Mehta</strong><span>Mumbai · Birthday Cake</span></div></div>
+          </div>
+          <div class="test-card">
+            <div class="test-stars" aria-label="5 stars">★★★★★</div>
+            <p class="test-quote">"Ordered a Spiderman cake for my son's 7th birthday and he was absolutely thrilled — said it was the best birthday ever! Delivery was perfectly on time and the cake was so fresh."</p>
+            <div class="test-author"><div class="test-avatar">R</div><div><strong>Rahul Sharma</strong><span>Pune · Spiderman Theme Cake</span></div></div>
+          </div>
+          <div class="test-card">
+            <div class="test-stars" aria-label="5 stars">★★★★★</div>
+            <p class="test-quote">"The anniversary cake was so romantic and beautiful. My wife was moved to tears! The cream roses looked completely real. Best cake we've ever had. Highly recommend The Sweet Retreat."</p>
+            <div class="test-author"><div class="test-avatar">A</div><div><strong>Arjun Nair</strong><span>Mumbai · Anniversary Cake</span></div></div>
+          </div>
+          <div class="test-card">
+            <div class="test-stars" aria-label="5 stars">★★★★★</div>
+            <p class="test-quote">"I wanted something very specific for my daughter's graduation and they delivered beyond expectations. The photo cake turned out absolutely stunning. Amazing quality and brilliant service!"</p>
+            <div class="test-author"><div class="test-avatar">S</div><div><strong>Sunita Joshi</strong><span>Pune · Photo Graduation Cake</span></div></div>
+          </div>
+        </div>
+        <button class="test-arrow t-right" id="testRight" aria-label="Next review">&#8250;</button>
+      </div>
+      <div class="test-dots" id="testDots" role="tablist">
+        <button class="t-dot active" data-idx="0" role="tab" aria-selected="true" aria-label="Review 1"></button>
+        <button class="t-dot" data-idx="1" role="tab" aria-selected="false" aria-label="Review 2"></button>
+        <button class="t-dot" data-idx="2" role="tab" aria-selected="false" aria-label="Review 3"></button>
+        <button class="t-dot" data-idx="3" role="tab" aria-selected="false" aria-label="Review 4"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+
+        <div class="footer-brand">
+          <div class="f-logo">
+            <svg width="30" height="30" viewBox="0 0 38 38" fill="none" aria-hidden="true"><rect x="5" y="21" width="28" height="12" rx="3.5" fill="#D45C82"/><rect x="9" y="13" width="20" height="10" rx="2.5" fill="#C9883A"/><rect x="14" y="7" width="10" height="8" rx="2" fill="rgba(255,255,255,0.6)"/></svg>
+            <span>The Sweet Retreat</span>
+          </div>
+          <p class="f-tagline">Artisan cakes crafted with love, delivered fresh to your door across Mumbai and Pune.</p>
+          <div class="f-socials">
+            <a href="https://www.instagram.com" class="f-social-btn" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              Instagram
+            </a>
+            <a href="https://wa.me/917208354808" class="f-social-btn f-wa-btn" aria-label="WhatsApp" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="f-col">
+          <h4 class="f-col-title">Quick Links</h4>
+          <ul class="f-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">Custom Orders</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="f-col">
+          <h4 class="f-col-title">Our Cakes</h4>
+          <ul class="f-links">
+            <li><a href="#">Birthday Cakes</a></li>
+            <li><a href="#">Anniversary Cakes</a></li>
+            <li><a href="#">Wedding Cakes</a></li>
+            <li><a href="#">Theme Cakes</a></li>
+            <li><a href="#">Designer Cakes</a></li>
+            <li><a href="#">Eggless Cakes</a></li>
+          </ul>
+        </div>
+
+        <div class="f-col">
+          <h4 class="f-col-title">Get in Touch</h4>
+          <ul class="f-contact">
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.09 9.81a19.78 19.78 0 01-3.07-8.67A2 2 0 013 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              <a href="tel:+917208354808">+91 72083 54808</a>
+            </li>
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:abc@gmail.com">abc@gmail.com</a>
+            </li>
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Mumbai &amp; Pune</span>
+            </li>
+          </ul>
+          <div class="f-cities">
+            <span class="f-city-badge">📍 Mumbai</span>
+            <span class="f-city-badge">📍 Pune</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container f-bottom-inner">
+        <p>© 2025 The Sweet Retreat. Made with ❤️ in Mumbai.</p>
+        <div class="f-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+          <a href="#">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/917208354808" class="wa-float" aria-label="Chat on WhatsApp" target="_blank" rel="noopener noreferrer">
+    <svg width="27" height="27" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-tooltip">Order on WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
